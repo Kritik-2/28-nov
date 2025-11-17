@@ -1,0 +1,1334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For My Love ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Poppins", sans-serif;
+  background: radial-gradient(circle at top left, #ff9a9e, #fad0c4, #ffe9e3);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #2b2330;
+}
+.app {
+  width: 100%;
+  max-width: 1100px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 24px;
+  padding: 24px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.18);
+  backdrop-filter: blur(18px);
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.logo-circle {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  color: #fff;
+  font-weight: 700;
+}
+.header-title-main {
+  font-size: 20px;
+  font-weight: 700;
+}
+.header-title-sub {
+  font-size: 12px;
+  opacity: 0.7;
+}
+.header-badge {
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: #fff1f4;
+  font-size: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.header-badge span {
+  font-size: 16px;
+}
+.main {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: 18px;
+}
+@media (max-width: 900px) {
+  .main {
+    grid-template-columns: 1fr;
+  }
+}
+.card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+  position: relative;
+  overflow: hidden;
+}
+.card h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+.card small {
+  font-size: 11px;
+  opacity: 0.6;
+}
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+.chip {
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #fff4f8;
+  font-size: 11px;
+}
+.chip strong {
+  font-weight: 600;
+}
+.primary-btn {
+  border: none;
+  border-radius: 999px;
+  padding: 10px 18px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  color: #fff;
+  margin-top: 12px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, opacity 0.15s ease;
+}
+.primary-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(255, 119, 167, 0.45);
+}
+.primary-btn:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+.ghost-btn {
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-size: 11px;
+  border: 1px dashed rgba(0, 0, 0, 0.12);
+  background: #fff;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.tag-pill {
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #f7f7f9;
+  font-size: 11px;
+}
+.hero-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-top: 8px;
+}
+.hero-highlight {
+  color: #ff4b84;
+}
+.typewriter {
+  min-height: 44px;
+  margin-top: 6px;
+  font-size: 13px;
+  opacity: 0.8;
+}
+.hero-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 16px;
+  font-size: 11px;
+  opacity: 0.7;
+}
+.hero-heart-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.hero-heart {
+  font-size: 16px;
+  animation: b 1.6s infinite;
+}
+.hero-heart:nth-child(2) {
+  animation-delay: 0.2s;
+}
+.hero-heart:nth-child(3) {
+  animation-delay: 0.4s;
+}
+@keyframes b {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px) scale(1.1); }
+}
+.section-tabs {
+  display: flex;
+  gap: 8px;
+  margin-top: 14px;
+}
+.section-tab {
+  flex: 1;
+  text-align: center;
+  padding: 7px 6px;
+  border-radius: 999px;
+  font-size: 11px;
+  border: 1px solid transparent;
+  background: #f7f7f9;
+  cursor: pointer;
+  transition: background 0.18s ease, border 0.18s ease, transform 0.12s ease;
+}
+.section-tab.active {
+  background: #ffe4ee;
+  border-color: #ff8fb1;
+  transform: translateY(-1px);
+}
+.section-content {
+  margin-top: 14px;
+}
+.timeline {
+  display: grid;
+  gap: 10px;
+}
+.timeline-item {
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: #fff5f9;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+.timeline-item:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(255, 119, 167, 0.25);
+}
+.timeline-date {
+  font-size: 11px;
+  opacity: 0.7;
+}
+.timeline-title {
+  font-size: 13px;
+  font-weight: 600;
+}
+.timeline-text {
+  font-size: 11px;
+  margin-top: 2px;
+  opacity: 0.85;
+}
+.timeline-tag {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  font-size: 10px;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.7);
+}
+.quiz-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.quiz-q {
+  font-size: 13px;
+  font-weight: 600;
+}
+.quiz-options {
+  display: grid;
+  gap: 8px;
+}
+.quiz-option {
+  border-radius: 999px;
+  padding: 8px 12px;
+  font-size: 12px;
+  border: 1px solid #f0d1de;
+  cursor: pointer;
+  background: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background 0.12s ease, transform 0.12s ease, box-shadow 0.12s ease, border 0.12s ease;
+}
+.quiz-option:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(255, 119, 167, 0.2);
+}
+.quiz-option.correct {
+  background: #e7ffe9;
+  border-color: #78d98e;
+}
+.quiz-option.wrong {
+  background: #ffe6ea;
+  border-color: #ff8fa3;
+}
+.quiz-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  opacity: 0.8;
+}
+.quiz-score-pill {
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #fff5f8;
+  font-size: 11px;
+}
+.memories-section {
+  display: grid;
+  gap: 10px;
+}
+.memory-display {
+  padding: 12px;
+  border-radius: 16px;
+  background: #fff4f7;
+  min-height: 80px;
+  font-size: 12px;
+  line-height: 1.4;
+}
+.memory-meta {
+  margin-top: 6px;
+  font-size: 10px;
+  opacity: 0.8;
+}
+.memory-btn-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+}
+.memory-btn-row small {
+  opacity: 0.6;
+  font-size: 10px;
+}
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.card {
+  animation: fadeUp 0.8s ease both;
+}
+
+@keyframes fadeUp {
+  0% { opacity: 0; transform: translateY(10px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.primary-btn:hover::after {
+  content: "✨";
+  margin-left: 6px;
+  animation: sparklePop 0.4s ease;
+}
+
+@keyframes sparklePop {
+  0% { opacity: 0; transform: scale(0.4); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+.gallery-item {
+  border-radius: 14px;
+  overflow: hidden;
+  position: relative;
+  background: #ffe1ec;
+  aspect-ratio: 4 / 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  padding: 8px;
+  text-align: center;
+}
+.gallery-item span {
+  position: absolute;
+  bottom: 6px;
+  right: 8px;
+  font-size: 16px;
+}
+.gallery-note {
+  margin-top: 8px;
+  font-size: 10px;
+  opacity: 0.7;
+}
+.right-top {
+  display: grid;
+  gap: 14px;
+}
+.counter-box {
+  border-radius: 18px;
+  padding: 12px;
+  background: linear-gradient(135deg, #ffd1ff, #f7f0ff);
+}
+.counter-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.counter-main {
+  font-size: 22px;
+  font-weight: 700;
+}
+.counter-label {
+  font-size: 11px;
+  opacity: 0.7;
+}
+.counter-sub {
+  margin-top: 4px;
+  font-size: 11px;
+}
+.love-meter {
+  margin-top: 10px;
+}
+.love-meter-bar {
+  width: 100%;
+  height: 10px;
+  border-radius: 999px;
+  background: #ffe6f0;
+  overflow: hidden;
+}
+.love-meter-fill {
+  height: 100%;
+  width: 0%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #ff416c, #ff4b2b);
+  transition: width 1.2s ease-out;
+}
+.footer-note {
+  margin-top: 10px;
+  font-size: 10px;
+  opacity: 0.75;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer-note span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.secret-note-card {
+  border-radius: 18px;
+  padding: 14px;
+  background: #fff8e6;
+  font-size: 12px;
+  line-height: 1.5;
+  position: relative;
+}
+.secret-btn {
+  margin-top: 10px;
+  border-radius: 999px;
+  padding: 8px 14px;
+  border: none;
+  background: #ff9f43;
+  color: #fff;
+  font-size: 12px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+.secret-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(255, 159, 67, 0.5);
+}
+.secret-text {
+  margin-top: 8px;
+  opacity: 0;
+  max-height: 0;
+  overflow: hidden;
+  transition: opacity 0.35s ease, max-height 0.35s ease;
+}
+.secret-text.visible {
+  opacity: 1;
+  max-height: 500px;
+}
+.start-overlay {
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle at top, rgba(255, 255, 255, 0.98), rgba(255, 150, 180, 0.85));
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+}
+.start-box {
+  width: 92%;
+  max-width: 420px;
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 22px;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.song-box {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-radius: 16px;
+  background: #fff5fb;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.song-title {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.song-sub {
+  font-size: 11px;
+  opacity: 0.8;
+  margin-bottom: 8px;
+}
+
+.song-box a {
+  text-decoration: none;
+}
+
+.start-title {
+  font-size: 22px;
+  font-weight: 700;
+}
+.start-sub {
+  margin-top: 8px;
+  font-size: 13px;
+  opacity: 0.8;
+}
+.start-pill-row {
+  margin-top: 14px;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.start-pill {
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  background: #fff5f7;
+}
+
+.coupon-display {
+  margin-top: 10px;
+  padding: 14px 16px;
+  border-radius: 16px;
+  background: #fff4fa;
+  font-size: 13px;
+  line-height: 1.5;
+  min-height: 60px;
+}
+
+.coupon-tag {
+  margin-top: 6px;
+  font-size: 11px;
+  opacity: 0.75;
+}
+
+/* Floating hearts on click */
+.floating-heart {
+  position: fixed;
+  font-size: 18px;
+  pointer-events: none;
+  animation: floatUp 1.2s ease-out forwards;
+  z-index: 9999;
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  60% {
+    transform: translateY(-60px) scale(1.2);
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateY(-100px) scale(0.9);
+    opacity: 0;
+  }
+}
+
+
+.gallery-item {
+  border-radius: 14px;
+  overflow: hidden;
+  position: relative;
+  background: #ffe1ec;
+  aspect-ratio: 4 / 3;
+}
+
+/* new */
+.gallery-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* optional small caption on top of image */
+.gallery-caption {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: rgba(0,0,0,0.45);
+  color: #fff;
+}
+
+.future-box {
+  padding: 14px 16px;
+  border-radius: 18px;
+  background: #fff4f0;
+  margin-top: 10px;
+}
+
+.glow-name {
+  animation: glowPulse 2.5s ease-in-out infinite;
+}
+
+@keyframes glowPulse {
+  0% { text-shadow: 0 0 0px rgba(255,0,90,0.3); }
+  50% { text-shadow: 0 0 10px rgba(255,0,120,0.5); }
+  100% { text-shadow: 0 0 0px rgba(255,0,90,0.3); }
+}
+
+
+.future-textarea {
+  width: 100%;
+  margin-top: 8px;
+  border-radius: 12px;
+  border: 1px solid rgba(0,0,0,0.08);
+  padding: 10px 12px;
+  font-family: inherit;
+  font-size: 12px;
+  resize: vertical;
+  min-height: 90px;
+  background: #fff;
+}
+
+.future-meta {
+  margin-top: 6px;
+  font-size: 10px;
+  opacity: 0.7;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sparkle {
+  position: fixed;
+  top: -10px;
+  width: 6px;
+  height: 6px;
+  background: rgba(255, 130, 170, 0.8);
+  border-radius: 50%;
+  animation: sparkleFall 6s linear infinite;
+  z-index: -1;
+}
+
+@keyframes sparkleFall {
+  0% { transform: translateY(-10px) translateX(0) scale(1); opacity: 1; }
+  100% { transform: translateY(120vh) translateX(40px) scale(0.5); opacity: 0; }
+}
+
+.song-heart {
+  margin-top: 6px;
+  font-size: 14px;
+  animation: pulseBeat 1.4s infinite;
+  text-align: center;
+}
+
+.heart-typing {
+  font-size: 20px;
+  animation: ht 1.2s infinite;
+  text-align: left;
+}
+
+@keyframes ht {
+  0% { opacity: 0.2; transform: translateY(0); }
+  50% { opacity: 1; transform: translateY(-4px); }
+  100% { opacity: 0.2; transform: translateY(0); }
+}
+
+
+@keyframes pulseBeat {
+  0%, 100% { transform: scale(1); opacity: 0.8; }
+  50% { transform: scale(1.3); opacity: 1; }
+}
+
+.start-btn {
+  margin-top: 16px;
+  border-radius: 999px;
+  padding: 10px 20px;
+  border: none;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.start-foot {
+  margin-top: 10px;
+  font-size: 11px;
+  opacity: 0.7;
+}
+.hidden {
+  display: none;
+}
+.pulse-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: #ff4b84;
+  box-shadow: 0 0 0 0 rgba(255, 75, 132, 0.7);
+  animation: c 1.6s infinite;
+}
+@keyframes c {
+  0% { box-shadow: 0 0 0 0 rgba(255, 75, 132, 0.7); }
+  70% { box-shadow: 0 0 0 10px rgba(255, 75, 132, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(255, 75, 132, 0); }
+}
+</style>
+</head>
+<body>
+<div class="start-overlay" id="startOverlay">
+  <div class="start-box">
+    <div class="pulse-dot" style="margin:0 auto 10px auto;"></div>
+    <div class="start-title" class="glow-name">Hi Kashuu ❤️</div>
+    <div class="start-sub">
+        From 6th standard cheating partners to “official” on 28 November – I kept all our moments in my head.  
+        This time I built a whole page just for us.
+    </div>
+    <div class="start-pill-row">
+        <div class="start-pill">Since 6th standard</div>
+        <div class="start-pill">Reunited in 12th</div>
+        <div class="start-pill">Official: 28 November 🗓️</div>
+    </div>
+    <button class="start-btn" id="startBtn">
+      Open your surprise
+      <span>🎁</span>
+    </button>
+    <div class="start-foot">Best experienced with sound off and heart on 💗</div>
+  </div>
+</div>
+
+<div class="app" id="app" style="opacity:0; transform:translateY(12px); transition:opacity 0.4s ease, transform 0.4s ease;">
+  <div class="header">
+    <div class="header-left">
+      <div class="logo-circle">❤️</div>
+      <div>
+        <div class="header-title-main" class="glow-name">For Kashuu❤️</div>
+        <div class="header-title-sub">From Your Capybara • Our 1 year edition</div>
+      </div>
+    </div>
+    <div class="header-badge">
+    <span>📅</span>
+    <div>
+        <div style="font-size:11px;font-weight:600;">Since 28 November 2024</div>
+        <div style="font-size:10px;opacity:0.7;">From 6th class chaos to 1 year of us</div>
+    </div>
+</div>
+  </div>
+
+  <div class="main">
+    <div style="display:flex; flex-direction:column; gap:14px;">
+      <div class="card">
+        <div class="ghost-btn">
+          <span class="pulse-dot"></span>
+          Live: My love letter dashboard for you
+        </div>
+        <div class="hero-title">
+          <span class="hero-highlight" class="glow-name">Hey Kashuu,</span> thanks for choosing me every day.❤️❤️
+        </div>
+        <div class="typewriter" id="typewriter"></div>
+        <div class="chip-row">
+          <div class="chip"><strong>01</strong> year of patience</div>
+          <div class="chip"><strong>∞</strong> inside jokes</div>
+          <div class="chip">Your smile &gt; everything</div>
+        </div>
+        <button class="primary-btn" id="scrollMemories">
+          Jump to our story
+          <span>📖</span>
+        </button>
+        <div class="hero-footer">
+          <div class="hero-heart-row">
+            <div class="hero-heart">💗</div>
+            <div class="hero-heart">💗</div>
+            <div class="hero-heart">💗</div>
+          </div>
+          <div>Made only for your eyes.</div>
+        </div>
+      </div>
+
+      <div class="card" id="memoriesCard">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <div>
+            <h2>Our Story Timeline</h2>
+            <small>Tap each moment to relive it.</small>
+          </div>
+          <div class="tag-pill">1 year scrapbook</div>
+        </div>
+        <div class="section-tabs" style="margin-top:12px;">
+          <button class="section-tab active" data-tab="timelineTab">Timeline</button>
+          <button class="section-tab" data-tab="quizTab">How well you know us?</button>
+          <button class="section-tab" data-tab="memoriesTab">Random Memory Generator</button>
+        </div>
+
+        <div class="section-content">
+          <div id="timelineTab" class="tab-panel">
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">6th standard • First seats together</div>
+                    <div class="timeline-title">Cheating partners, not yet lovers</div>
+                    <div class="timeline-text">
+                    We sat in the same class, cheated together in exams and acted like normal classmates. I didn’t know back then that the girl I was copying answers from would become my whole world.
+                    </div>
+                    <div class="timeline-tag">Origin story ✏️</div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">After 6th • Different paths</div>
+                    <div class="timeline-title">We drifted, but I remembered you</div>
+                    <div class="timeline-text">
+                    Life moved on, classes changed, but “that girl from 6th” stayed as a tiny memory in my mind. I had no idea our story was just paused, not finished.
+                    </div>
+                    <div class="timeline-tag">Silent years ⏳</div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">12th standard • Social media</div>
+                    <div class="timeline-title">Re-entering each other’s lives</div>
+                    <div class="timeline-text">
+                    We started talking again on social media. Simple chats, random replies, and slowly the comfort of 6th standard came back – but this time with more feelings.
+                    </div>
+                    <div class="timeline-tag">Reconnection 🔁</div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">School trip • Friend’s phone</div>
+                    <div class="timeline-title">“I knew it was you” moment</div>
+                    <div class="timeline-text">
+                    You texted me from your friend’s phone on the trip, and I still recognised it was you. That day I realised: I don’t just like talking to you, I know you.
+                    </div>
+                    <div class="timeline-tag">Heart recognition 💡</div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">28 November • Official day</div>
+                    <div class="timeline-title">From ‘we’ to ‘us’</div>
+                    <div class="timeline-text">
+                    The day we finally made it official. From 6th standard cheating to 12th standard chatting to this – 28 November is the day Capybara got to call Kashuu his.
+                    </div>
+                    <div class="timeline-tag">Chapter 1 of forever 📍</div>
+                </div>
+            </div>
+
+          </div>
+
+          <div id="quizTab" class="tab-panel hidden">
+            <div class="quiz-card">
+              <div class="quiz-q" id="quizQuestion"></div>
+              <div class="quiz-options" id="quizOptions"></div>
+              <div class="quiz-meta">
+                <div id="quizProgress"></div>
+                <div class="quiz-score-pill" id="quizScore"></div>
+              </div>
+              <button class="primary-btn" id="nextQuestionBtn">
+                Next question
+                <span>➡️</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="memoriesTab" class="tab-panel hidden">
+            <div class="memories-section">
+              <div class="memory-display" id="memoryDisplay"></div>
+              <div class="memory-meta" id="memoryMeta"></div>
+              <div class="memory-btn-row">
+                <small>Tap the button to pull a random moment from my heart.</small>
+                <button class="primary-btn" id="memoryBtn">
+                  Generate a memory
+                  <span>🎲</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Mini Photo Wall</h2>
+        <small>When we see future in each other's eyes.</small>
+        <div class="gallery-grid">
+        <div class="gallery-item">
+            <img src="./images/us1.jpg" alt="First time I saw you" class="gallery-img">
+            <div class="gallery-caption"></div>
+        </div>
+        <div class="gallery-item">
+            <img src="./images/us2.jpg" alt="Long call" class="gallery-img">
+            <div class="gallery-caption"></div>
+        </div>
+        <div class="gallery-item">
+            <img src="./images/us3.jpg" alt="Her laugh" class="gallery-img">
+            <div class="gallery-caption"></div>
+        </div>
+        <div class="gallery-item">
+            <img src="./images/us4.jpg" alt="Us doing nothing" class="gallery-img">
+            <div class="gallery-caption"></div>
+        </div>
+        </div>
+
+        <div class="gallery-note">
+          I want to replace them with the ones from all the places we’ll go together.
+        </div>
+      </div>
+      <div class="card" style="text-align:center;">
+        <img src="./images/us5.jpg" 
+            style="width:100%; border-radius:20px; margin-bottom:10px; box-shadow:0 8px 20px rgba(0,0,0,0.1);">
+        <small>One of my favourite memories with you, Kashuu.</small>
+      </div>
+      <div class="card">
+        <h2>Love Coupons for You</h2>
+        <small>Click the button and I’ll owe you whatever comes up on the screen.</small>
+
+        <div class="coupon-display" id="couponDisplay">
+            First coupon: one long, distraction-free call where I only listen to you and don’t touch my phone for anything else. 💌
+        </div>
+        <div class="coupon-tag" id="couponTag">
+            Tap “Generate” to get another surprise coupon.
+        </div>
+
+        <button class="primary-btn" id="couponBtn" style="margin-top:12px;">
+            Generate a coupon
+            <span>🎟️</span>
+        </button>
+       </div>
+
+    </div>
+
+    <div class="right-top">
+      <div class="card">
+        <div class="counter-box">
+            <div class="counter-row">
+            <div>
+                <div class="counter-main" id="daysCounter">365</div>
+                <div class="counter-label">days of us (and growing).</div>
+            </div>
+            <div style="text-align:right;">
+                <div style="font-size:11px;">Started with</div>
+                <div style="font-size:13px;font-weight:600;">a message</div>
+            </div>
+            </div>
+            <div class="counter-sub">If I got a rupee for every time I smiled because of you, I’d be retired by now.</div>
+            <div class="love-meter">
+            <div style="display:flex;justify-content:space-between;font-size:11px;margin-bottom:4px;">
+                <span>Love meter</span>
+                <span id="lovePercent">0%</span>
+            </div>
+            <div class="love-meter-bar">
+                <div class="love-meter-fill" id="loveFill"></div>
+            </div>
+            </div>
+        </div>
+
+        <div class="song-box">
+            <div class="song-title">Our song 🎵</div>
+            <div class="song-sub">
+            I made this song for us. Whenever you miss me or our chaos a little extra, tap this and listen – it’s our 6th-to-12th-to-28 November story in audio form.
+            </div>
+            <a href="https://www.topmediai.com/app/ai-music/shared/10749250" target="_blank" class="primary-btn playSongBtn">
+            Play our song
+            <div class="song-heart">💓</div>
+            <!-- <span>❤️</span> -->
+            </a>
+        </div>
+
+  <div class="footer-note">
+    <span>Built with too many thoughts of you 💭</span>
+    <span>Version 1.0 of forever</span>
+  </div>
+</div>
+
+
+      <div class="card">
+        <div class="secret-note-card">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;">
+            <div>
+              <h2>A tiny serious paragraph</h2>
+              <small>Click to reveal what I never say properly on call.</small>
+            </div>
+            <div style="font-size:24px;">🔐</div>
+          </div>
+          <button class="secret-btn" id="secretBtn">
+            Reveal the honest part
+            <span>📝</span>
+          </button>
+          <div class="secret-text" id="secretText">
+            Kashuu, I know I’m not perfect. I delay replies, I overthink and I don’t always express things the way you deserve.  
+            But from that 6th standard classroom, to 12th standard chats, to you texting me from a friend’s phone on that trip, to 28 November – you have been the most unexpected, beautiful constant in my life.<br><br>
+            Capybara is genuinely so grateful that you stayed, that you chose us, and that you keep choosing us even on difficult days. I don’t know what our future looks like in detail, but I know one thing very clearly: I want that future to have you in it.  
+            Thank you for this first year, for every version of you I’ve met so far, and for every version I’ll fall for again and again.
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <h2>Message to future us</h2>
+        <small>You can write something here for our future selves to read later.</small>
+        <div class="future-box">
+            <textarea
+            id="futureMessage"
+            class="future-textarea"
+            placeholder="Dear future us, I hope we are still laughing at our 6th standard cheating stories and still choosing each other every single day..."
+            ></textarea>
+            <div class="future-meta">
+            <span id="futureStatus">Not saved yet.</span>
+            <button class="primary-btn" id="futureSaveBtn">
+                Save message
+                <span>📩</span>
+            </button>
+            </div>
+        </div>
+        </div>
+        <div class="card">
+            <h2>Next Anniversary Countdown</h2>
+            <div id="countdown" style="font-size: 22px; margin-top: 6px; font-weight: 600;"></div>
+            <small>Can’t wait for our next 28 November together ❤️</small>
+        </div>
+        <div id="endMessage" 
+            style="display:none; text-align:center; margin-top:40px; opacity:0; transition:0.4s;">
+            Thank you for reading everything, Kashuu.  
+            Just wanted to say… I love you. ❤️  
+        </div>
+
+    </div>
+  </div>
+</div>
+
+<script>
+var t = document.getElementById("typewriter");
+var u = "From 6th standard cheating sessions to 12th standard late-night chats and an official 28 November, you turned from ‘classmate’ into my favourite person ever, Kashuu.";
+var v = 0;
+function w() {
+  if (v <= u.length) {
+    t.textContent = u.slice(0, v);
+    v++;
+    setTimeout(w, 40);
+  }
+}
+var x = document.querySelectorAll(".section-tab");
+var y = document.querySelectorAll(".tab-panel");
+function z(a) {
+  x.forEach(function(b) {
+    if (b.dataset.tab === a) {
+      b.classList.add("active");
+    } else {
+      b.classList.remove("active");
+    }
+  });
+  y.forEach(function(b) {
+    if (b.id === a) {
+      b.classList.remove("hidden");
+    } else {
+      b.classList.add("hidden");
+    }
+  });
+}
+x.forEach(function(a) {
+  a.addEventListener("click", function() {
+    z(a.dataset.tab);
+  });
+});
+var aa = document.getElementById("scrollMemories");
+var ab = document.getElementById("memoriesCard");
+aa.addEventListener("click", function() {
+  ab.scrollIntoView({ behavior: "smooth", block: "start" });
+});
+
+var snd = new Audio("./sounds/click.mp3"); // add a cute click sound in your folder
+
+document.querySelector('.playSongBtn')?.addEventListener("click", () => {
+  snd.play();
+});
+
+
+var ac = [
+  {
+    q: "Who got attached first (be honest)?",
+    options: ["Kashuu", "Capybara", "Both at the same time", "Still denying it"],
+    answer: 1
+  },
+  {
+    q: "If I could only keep one thing, I would keep:",
+    options: ["Your smile", "Your voice", "Your hugs", "Every single version of you"],
+    answer: 3
+  },
+  {
+    q: "My favourite time to talk to you is:",
+    options: ["Late night", "Random afternoon", "Right after something good happens", "All the time, honestly"],
+    answer: 3
+  }
+];
+var ad = 0;
+var ae = 0;
+var af = document.getElementById("quizQuestion");
+var ag = document.getElementById("quizOptions");
+var ah = document.getElementById("quizProgress");
+var ai = document.getElementById("quizScore");
+var aj = document.getElementById("nextQuestionBtn");
+function ak() {
+  var a = ac[ad];
+  af.textContent = a.q;
+  ag.innerHTML = "";
+  a.options.forEach(function(b, c) {
+    var d = document.createElement("button");
+    d.className = "quiz-option";
+    d.textContent = b;
+    d.dataset.index = c;
+    d.addEventListener("click", al);
+    ag.appendChild(d);
+  });
+  ah.textContent = "Question " + (ad + 1) + " of " + ac.length;
+  ai.textContent = "Score: " + ae + "/" + ac.length;
+}
+function al(b) {
+  var c = b.currentTarget;
+  var d = parseInt(c.dataset.index);
+  var e = ac[ad].answer;
+  var f = ag.querySelectorAll(".quiz-option");
+  f.forEach(function(g) {
+    g.disabled = true;
+    var h = parseInt(g.dataset.index);
+    if (h === e) {
+      g.classList.add("correct");
+    }
+    if (h === d && d !== e) {
+      g.classList.add("wrong");
+    }
+  });
+  if (d === e) {
+    ae++;
+    ai.textContent = "Score: " + ae + "/" + ac.length;
+  }
+}
+aj.addEventListener("click", function() {
+  ad++;
+  if (ad >= ac.length) {
+    ad = 0;
+    ae = 0;
+  }
+  ak();
+});
+var am = [
+  {
+    text: "Us in 6th standard, low-key cheating together and acting like nothing happened, not knowing this was our first ‘team work’ moment.",
+    tag: "Cheating but cute"
+  },
+  {
+    text: "The first time we properly started texting again in 12th – that feeling of ‘oh, this person still feels familiar’ after so many years.",
+    tag: "Old chapter, new vibe"
+  },
+  {
+    text: "That school trip, when you messaged me from your friend’s phone and I still recognised it was you. My heart knew you better than the contact name.",
+    tag: "I just knew it was you"
+  },
+  {
+    text: "Those chats that slowly shifted from normal talks to deeper ones – the overthinking, the comfort, the ‘goodnight’ messages that were not so simple anymore.",
+    tag: "When friendship turned into feelings"
+  },
+  {
+    text: "The moment 28 November became ‘our date’. I might not have said everything out loud, but inside I was the happiest version of Capybara ever.",
+    tag: "Officially us"
+  }
+];
+var an = document.getElementById("memoryDisplay");
+var ao = document.getElementById("memoryMeta");
+var ap = document.getElementById("memoryBtn");
+function aq() {
+  var a = Math.floor(Math.random() * am.length);
+  an.innerHTML = am[a].text;
+  ao.innerHTML = "Tag: " + am[a].tag;
+}
+ap.addEventListener("click", aq);
+aq();
+var ar = document.getElementById("loveFill");
+var as = document.getElementById("lovePercent");
+function at() {
+  var a = 95;
+  ar.style.width = a + "%";
+  as.textContent = a + "% (the remaining 5% is just me pretending to be normal)";
+}
+var au = document.getElementById("secretBtn");
+var av = document.getElementById("secretText");
+var aw = false;
+au.addEventListener("click", function() {
+  aw = !aw;
+  if (aw) {
+    av.classList.add("visible");
+    au.innerHTML = "Okay, hide it again <span>🙈</span>";
+  } else {
+    av.classList.remove("visible");
+    au.innerHTML = "Reveal the honest part <span>📝</span>";
+  }
+});
+var ax = document.getElementById("startOverlay");
+var ay = document.getElementById("startBtn");
+var az = document.getElementById("app");
+ay.addEventListener("click", function() {
+  ax.classList.add("hidden");
+  az.style.opacity = "1";
+  az.style.transform = "translateY(0)";
+  setTimeout(w, 300);
+  setTimeout(at, 600);
+  ak();
+});
+
+var couponList = [
+  {
+    text: "One full storytime call where I tell you every small detail I remember from our 6th standard cheating days and how I secretly loved being your partner in crime.",
+    tag: "For days you want nostalgia."
+  },
+  {
+    text: "A ‘12th standard throwback’ night where we scroll, stalk and laugh about our old chats and how we slowly came back into each other’s lives.",
+    tag: "Valid any night you miss old us."
+  },
+  {
+    text: "A detailed explanation of how I instantly knew it was you texting from your friend’s phone on that school trip – plus exactly what went on in my head then.",
+    tag: "Proof that I really know you."
+  },
+  {
+    text: "One full proper date planned by Capybara – place, time, vibe – where all you have to do is show up and be the main character.",
+    tag: "Use when you want princess treatment."
+  },
+  {
+    text: "A long written message from me about our first year as an ‘official’ couple since 28 November – everything I loved, everything I learned with you.",
+    tag: "For when you need written love."
+  },
+  {
+    text: "One movie/series night where you pick anything and I promise not to complain, just hug you (virtually or in person) and watch.",
+    tag: "Cheesy shows allowed."
+  }
+];
+
+var couponDisplay = document.getElementById("couponDisplay");
+var couponTag = document.getElementById("couponTag");
+var couponBtn = document.getElementById("couponBtn");
+
+function showCoupon() {
+  var i = Math.floor(Math.random() * couponList.length);
+  couponDisplay.textContent = couponList[i].text;
+  couponTag.textContent = couponList[i].tag;
+}
+
+if (couponBtn) {
+  couponBtn.addEventListener("click", showCoupon);
+}
+
+
+document.addEventListener("click", function(e) {
+  // Don’t trigger hearts when clicking buttons/inputs inside the start overlay
+  if (e.target.closest("#startOverlay")) return;
+
+  var h = document.createElement("span");
+  h.className = "floating-heart";
+  h.textContent = "💗";
+  h.style.left = e.clientX + "px";
+  h.style.top = e.clientY + "px";
+
+  document.body.appendChild(h);
+
+  setTimeout(function() {
+    h.remove();
+  }, 1200);
+});
+
+var fm = document.getElementById("futureMessage");
+var fsb = document.getElementById("futureSaveBtn");
+var fst = document.getElementById("futureStatus");
+var key = "future_us_message_v1";
+
+if (fm && fsb && fst) {
+  var saved = localStorage.getItem(key);
+  if (saved) {
+    fm.value = saved;
+    fst.textContent = "Last saved message is loaded.";
+  }
+
+  fsb.addEventListener("click", function() {
+    var text = fm.value.trim();
+    localStorage.setItem(key, text);
+    fst.textContent = "Saved for future us ✨";
+  });
+}
+
+for (let i = 0; i < 15; i++) {
+  let s = document.createElement("div");
+  s.className = "sparkle";
+  s.style.left = Math.random() * 100 + "vw";
+  s.style.animationDelay = Math.random() * 4 + "s";
+  document.body.appendChild(s);
+}
+
+function nextAnniversary() {
+    let now = new Date();
+    let year = now.getFullYear();
+    let target = new Date(year + 1, 10, 28); // month index 10 = November
+    let diff = target - now;
+    let days = Math.floor(diff / (1000 * 60 * 60 * 24));
+    var cd = document.getElementById("countdown");
+    if (cd) cd.textContent = days + " days left";
+  }
+  nextAnniversary();
+  setInterval(nextAnniversary, 60000);
+
+window.addEventListener("scroll", function() {
+  if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 50) {
+    var em = document.getElementById("endMessage");
+    em.style.display = "block";
+    setTimeout(() => em.style.opacity = 1, 50);
+  }
+});
+
+</script>
+</body>
+</html>
